@@ -1,0 +1,12 @@
+.env
+*.env
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.log
+*.sqlite
+*.db
+data/private/
+data/raw/
+secrets/
+credentials/
